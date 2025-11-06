@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>📋 DailyClassBoard</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" type="image/png" href="image.png" />
+</head>
+
+<body class="light">
+  <header>
+    <h1>📋 DailyClassBoard</h1>
+    <div class="icons">
+      <img src="settings.png" id="settingsBtn" alt="Settings" title="Settings">
+      <img src="add.png" id="addBtn" alt="Add" title="Add New">
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="controls">
+      
+      <div class="view-type">
+        <label for="viewMode">ভিউ:</label>
+        <select id="viewMode">
+          <option value="student">Student</option>
+          <option value="admin">Admin</option>
+        </select>
+      </div>
+
+      <div class="select-box">
+        <label for="semester">সেমিস্টার:</label>
+        <select id="semester">
+          <option value="1st">1st</option>
+          <option value="2nd">2nd</option>
+          <option value="3rd">3nd</option>
+          <option value="final">Final</option>
+        </select>
+      </div>
+
+      <div class="select-box">
+        <label for="shift">শিফট:</label>
+        <select id="shift">
+          <option value="morning">সকাল</option>
+          <option value="day" selected>দিবা</option>
+          <option value="evening">সন্ধ্যা</option>
+        </select>
+      </div>
+
+    </div>
+
+    <!-- 🧾 Notice List -->
+    <div id="noticeList" class="notice-list"></div>
+  </main>
+
+  <!-- ⚙️ Settings Modal -->
+  <div id="settingsModal" class="modal">
+    <div class="modal-content">
+      <h3>Settings</h3>
+      <button id="darkModeBtn">🌙 Dark Mode</button>
+      <button id="lightModeBtn">☀️ Light Mode</button>
+      <button id="adminLoginBtn">🔐 Admin Login</button>
+      <button id="closeSettings">Close</button>
+    </div>
+  </div>
+
+  <!-- 🔐 Admin Login Modal -->
+  <div id="loginModal" class="modal">
+    <div class="modal-content">
+      <h3>Admin Login</h3>
+      <input type="text" id="username" placeholder="Username">
+      <input type="password" id="password" placeholder="Password">
+      <button id="loginSubmit">Login</button>
+      <p id="loginMsg"></p>
+    </div>
+  </div>
+
+  <!-- ➕ Add Type Modal -->
+  <div id="addTypeModal" class="modal">
+    <div class="modal-content">
+      <h3>Add Type</h3>
+      <button id="addNoticeBtn">📢 Notice</button>
+      <button id="addVoteBtn">🗳️ Vote</button>
+    </div>
+  </div>
+
+  <!-- 📝 Add Notice / Vote Modal -->
+  <div id="formModal" class="modal">
+    <div class="modal-content" id="formContainer"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
